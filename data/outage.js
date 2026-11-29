@@ -1,6 +1,176 @@
 // 停電情報（四国電力送配電）
 // 出典: 四国電力送配電 停電地図 topoJSON (teidenchizushikoku.com)
 // 生成: tools/fetch_teiden.py（10分間隔リロード対象）
-// 取得時刻: 2026-11-29 06:45
-window.OUTAGE_DATA = [];
-window.OUTAGE_SUMMARY = {"total": 0, "updated": "2026-11-29 06:45"};
+// 取得時刻: 2026-11-29 11:54
+window.OUTAGE_DATA = [
+  {
+    "id": "out-0269528e",
+    "pref": "愛媛県",
+    "city": "八幡浜市",
+    "area": "保内町　川之石",
+    "lat": 33.480755,
+    "lon": 132.395315,
+    "households": 12,
+    "startTime": "2026/11/29 07:34:00",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-b9592207",
+    "pref": "愛媛県",
+    "city": "八幡浜市",
+    "area": "保内町　川之石",
+    "lat": 33.477127,
+    "lon": 132.394309,
+    "households": 12,
+    "startTime": "2026/11/29 07:34:00",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-5259f07b",
+    "pref": "愛媛県",
+    "city": "八幡浜市",
+    "area": "保内町　川之石",
+    "lat": 33.47813,
+    "lon": 132.391495,
+    "households": 12,
+    "startTime": "2026/11/29 07:34:00",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-ebccc859",
+    "pref": "愛媛県",
+    "city": "八幡浜市",
+    "area": "保内町　川之石",
+    "lat": 33.480591,
+    "lon": 132.389617,
+    "households": 12,
+    "startTime": "2026/11/29 07:34:00",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-02b22ad4",
+    "pref": "愛媛県",
+    "city": "八幡浜市",
+    "area": "保内町　川之石",
+    "lat": 33.481353,
+    "lon": 132.383231,
+    "households": 12,
+    "startTime": "2026/11/29 07:34:00",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-51a3253d",
+    "pref": "愛媛県",
+    "city": "八幡浜市",
+    "area": "保内町　川之石",
+    "lat": 33.468393,
+    "lon": 132.376848,
+    "households": 12,
+    "startTime": "2026/11/29 07:34:00",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-b61257be",
+    "pref": "愛媛県",
+    "city": "八幡浜市",
+    "area": "保内町　川之石",
+    "lat": 33.468449,
+    "lon": 132.406374,
+    "households": 12,
+    "startTime": "2026/11/29 07:34:00",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-6ca7b4ac",
+    "pref": "愛媛県",
+    "city": "八幡浜市",
+    "area": "保内町　川之石",
+    "lat": 33.478587,
+    "lon": 132.400516,
+    "households": 12,
+    "startTime": "2026/11/29 07:34:00",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-69dbec3b",
+    "pref": "愛媛県",
+    "city": "伊予市",
+    "area": "中山町　中山",
+    "lat": 33.640982,
+    "lon": 132.683032,
+    "households": 10,
+    "startTime": "2026/11/29 10:48:41",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-3da23d7d",
+    "pref": "愛媛県",
+    "city": "伊予市",
+    "area": "中山町　佐礼谷",
+    "lat": 33.685507,
+    "lon": 132.730736,
+    "households": 83,
+    "startTime": "2026/11/29 10:48:41",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-a40c5262",
+    "pref": "徳島県",
+    "city": "那賀郡　那賀町",
+    "area": "木頭　北川",
+    "lat": 33.786907,
+    "lon": 134.078873,
+    "households": 158,
+    "startTime": "2026/11/29 07:23:06",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-6181e3f6",
+    "pref": "徳島県",
+    "city": "那賀郡　那賀町",
+    "area": "木頭　折宇",
+    "lat": 33.743013,
+    "lon": 134.138699,
+    "households": 151,
+    "startTime": "2026/11/29 07:23:06",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  },
+  {
+    "id": "out-0a6b6f6f",
+    "pref": "徳島県",
+    "city": "那賀郡　那賀町",
+    "area": "木頭　西宇",
+    "lat": 33.769579,
+    "lon": 134.177575,
+    "households": 24,
+    "startTime": "2026/11/29 07:23:06",
+    "status": "outage",
+    "reason": "調査中",
+    "note": "現在、停電地域において故障箇所と原因を特定中です。"
+  }
+];
+window.OUTAGE_SUMMARY = {"total": 522, "updated": "2026-11-29 11:54"};
