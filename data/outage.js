@@ -1,20 +1,20 @@
 // 停電情報（四国電力送配電）
 // 出典: 四国電力送配電 停電地図 topoJSON (teidenchizushikoku.com)
 // 生成: tools/fetch_teiden.py（10分間隔リロード対象）
-// 取得時刻: 2026-12-26 11:06
+// 取得時刻: 2026-12-26 17:41
 window.OUTAGE_DATA = [
   {
-    "id": "out-f4d5d923",
+    "id": "out-3511bc70",
     "pref": "愛媛県",
-    "city": "宇和島市",
-    "area": "祝森",
-    "lat": 33.172794,
-    "lon": 132.562743,
-    "households": 239,
-    "startTime": "2026/12/26 09:27:00",
-    "status": "outage",
-    "reason": "不明",
-    "note": "現在、停電範囲の縮小作業に着手しております。"
+    "city": "今治市",
+    "area": "玉川町　別所",
+    "lat": 34.020295,
+    "lon": 132.974689,
+    "households": 8,
+    "startTime": "2026/12/26 12:30:00",
+    "status": "restoring",
+    "reason": "調査中",
+    "note": "現在、復旧作業中です。復旧は１８時頃を見込んでいます。"
   }
 ];
-window.OUTAGE_SUMMARY = {"total": 239, "updated": "2026-12-26 11:06"};
+window.OUTAGE_SUMMARY = {"total": 8, "updated": "2026-12-26 17:41"};
